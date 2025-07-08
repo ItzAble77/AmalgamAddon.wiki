@@ -23,6 +23,8 @@ The Amalgam Add-On adds a multitude of new hostile and neutral mobs and mob vari
 * Illusioners
 * Enchanters
 * Royal Guards
+* Flame Callers
+     * Burns down doors and wooden blocks in villages during raids.
 ***
 ## Miscellaneous
 ***
