@@ -24,5 +24,5 @@ The Amalgam Add-On adds a multitude of new hostile and neutral mobs and mob vari
 * Enchanters
 * Royal Guards
 ***
-Miscellaneous
+## Miscellaneous
 ***
