@@ -8,6 +8,6 @@ The Amalgam Add-On is currently a work in progress. As of 7/6/2025, proress is b
 Open the .mcaddon and .mcpack files to install them. Make sure to place the add-on resource pack over the standalone resource pack when applying them to a world. Applying these to an existing world is not recommended. This project has no dependencies.
 ***
 ## Bug Reports and Feature Requests
-Report bugs or request features in the official discord: [https://discord.gg/GqkK5bWMwD](https://github.com/ItzAbil77/AmalgamAddon/blob/main/url)
+Report bugs or request features in the official discord: [https://discord.gg/GqkK5bWMwD](https://discord.gg/GqkK5bWMwD)
 
-For more information about this project, see this YouTube channel: [https://youtube.com/@ItzAbil77?sub_confirmation=1](https://github.com/ItzAbil77/AmalgamAddon/blob/main/url)
+For more information about this project, see this YouTube channel: [https://youtube.com/@ItzAbil77?sub_confirmation=1](https://youtube.com/@ItzAbil77?sub_confirmation=1)
