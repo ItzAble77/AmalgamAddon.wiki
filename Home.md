@@ -12,4 +12,4 @@ To see existing features go to the [Features](https://github.com/ItzAbil77/Amalg
 ## Bug Reports and Feature Requests
 Report bugs or request features in the official discord: [https://discord.gg/GqkK5bWMwD](https://discord.gg/GqkK5bWMwD)
 
-For more information about this project, see this YouTube channel: [https://youtube.com/@ItzAbil77?sub_confirmation=1](https://youtube.com/@ItzAbil77?sub_confirmation=1)
+For more information about this project, see this YouTube channel: [https://youtube.com/@ItzAbil77](https://youtube.com/@ItzAbil77?sub_confirmation=1)
