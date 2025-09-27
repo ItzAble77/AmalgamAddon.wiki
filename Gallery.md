@@ -5,7 +5,6 @@
 />  
 
 Player looks at his inventory, which contains:  
-
 Inventory: Polished Andesite Tiles, Cut Andesite, Carved Oak Logs, Withered Bones (now dropped from Wither Skeletons instead of coal and bones)  
 Hotbar: Polished Stone Tiles, Cut Stone, Polished Stone, Cut Diorite, Iron Grates, Sandstone, Red Sandstone, Polished Granite Tiles, and Polished Granite Bricks  
 
