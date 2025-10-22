@@ -2,6 +2,13 @@
 **Withered Bones** can be used to craft **Withered Bone Blocks**, and are dropped from Wither Skeletons.  
 **Apple Pie** is crafted with sugar, an apple, and an egg.  
 ## Blocks
+**Acacia Mosaics** are a new, flammable, decorative block.  
+**Acacia Stumps** are the slab variant of Acacia Logs.  
+**Birch Mosaics** are a new, flammable, decorative block.  
+**Birch Stumps** are the slab variant of Birch Logs.  
+**Cut Andesite** is a new decorative block.  
+**Cut Deepslate** is a new decorative block.
+**Cut Stone** is a new decorative block.  
 **Cut Tuff** is a new decorative block.  
 **Gold Grates** can be waterlogged, and water can flow through them.  
 **Iron Grates** can be waterlogged, and water can flow through them.  
