@@ -6,6 +6,8 @@
 **Acacia Stumps** are the slab variant of Acacia Logs.  
 **Birch Mosaics** are a new, flammable, decorative block.  
 **Birch Stumps** are the slab variant of Birch Logs.  
+**Chiseled Red Sandstone Bricks** are a new decorative block.  
+**Chiseled Sandstone Bricks** are a new decorative block.  
 **Cut Andesite** is a new decorative block.  
 **Cut Deepslate** is a new decorative block.  
 **Cut Gold** is a new decorative block.  
@@ -14,11 +16,13 @@
 **Gold Grates** can be waterlogged, and water can flow through them.  
 **Iron Grates** can be waterlogged, and water can flow through them.  
 **Large Brick Blocks** are a new decorative block.  
+**Oak Mosaics** are a new, flammable, decorative block.  
 **Oak Stumps** are the slab variant of Oak Logs. They can be waterlogged, but they are flammable otherwise.  
 **Polished Andesite Tiles** are a new decorative block.  
 **Polished Tuff Pillars** are a new decorative block that can be placed in multiple orientations.  
 **Polished Tuff Tiles** are a new decorative block.  
-**Sandstone Bricks** are a new decorative block.
+**Red Sandstone Bricks** are a new decorative block.  
+**Sandstone Bricks** are a new decorative block.  
 ## Crafting Recipes
 _Most custom blocks are made using the stonecutter. Additionally, some may also have a crafting recipe._  
 
