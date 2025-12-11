@@ -7,7 +7,7 @@
 **Birch Mosaics** are a new, flammable, decorative block.  
 **Birch Stumps** are the slab variant of Birch Logs.  
 **Cut Andesite** is a new decorative block.  
-**Cut Deepslate** is a new decorative block.
+**Cut Deepslate** is a new decorative block.  
 **Cut Stone** is a new decorative block.  
 **Cut Tuff** is a new decorative block.  
 **Gold Grates** can be waterlogged, and water can flow through them.  
