@@ -1,4 +1,8 @@
-<img src="https://github.com/user-attachments/assets/19c9dc69-dffa-4acd-95e2-b415cefa97c1" alt="The project logo" style="max-width:100%; height:auto;" />
+<img src="https://github.com/user-attachments/assets/4ca4b276-04ca-4525-9082-bd9a0118e678" alt="A house made of thatch blocks" style="max-width:100%; height:auto;" />
+
+<img src="https://github.com/user-attachments/assets/889b578a-9308-4e0e-a13a-e283f4622160" alt="The new bronze armor, which replaces copper" style="max-width:100%; height:auto;" />
+
+<img src="https://github.com/user-attachments/assets/3a3a105e-5509-459b-aba6-be82fc1b0ddb" alt="A small build made using the new blackstone blocks and cut gold" style="max-width:100%; height:auto;" />
 
 <img src="https://github.com/user-attachments/assets/eb648c03-0682-4864-bcb9-885dd3099254" alt="An image of the player's inventory containing custom items" style="max-width:100%; height:auto;" />
 
