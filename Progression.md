@@ -1,7 +1,7 @@
 The Amalgam Add-On adds many new tiers of armor and tools, as well as branching progression suited to different playstyles. These range from dyeable rugged armor to lost soul armor, the strongest armor in the add-on.  
 
 THIS PAGE CONTAINS FEATURES THAT HAVE NOT BEEN IMPLEMENTED YET AND ARE THEREFORE SUBJECT TO CHANGE.  
-TO SEE CURRENTLY IMPLEMENTED FEATURES, SEE FEATURES PAGE OR CHANGELOG.
+TO SEE CURRENTLY IMPLEMENTED FEATURES, SEE GALLERY.
 ***
 # New Armor Mechanics
 ***
