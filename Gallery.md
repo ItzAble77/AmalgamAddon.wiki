@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/bfb985e5-6cc1-46b0-9642-386f04c9c147" alt="A gallery of custom paintings (not all are shown)" style="max-width:100%; height:auto;" />
+
 <img src="https://github.com/user-attachments/assets/5b6afdf0-41a2-45d0-b218-d4d9ab8f3866" alt="A small build made of endstone and purpur" style="max-width:100%; height:auto;" />
 
 <img src="https://github.com/user-attachments/assets/4ca4b276-04ca-4525-9082-bd9a0118e678" alt="A house made of thatch blocks" style="max-width:100%; height:auto;" />
