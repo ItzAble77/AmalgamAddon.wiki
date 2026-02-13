@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/52c9a201-2a41-41ee-884c-09dd918ca9de" alt="The new dyes, wools, flowers, and carpets obtainable through the sniffer!" style="max-width:100%; height:auto;" />
+
 <img src="https://github.com/user-attachments/assets/bfb985e5-6cc1-46b0-9642-386f04c9c147" alt="A gallery of custom paintings (not all are shown)" style="max-width:100%; height:auto;" />
 
 <img src="https://github.com/user-attachments/assets/5b6afdf0-41a2-45d0-b218-d4d9ab8f3866" alt="A small build made of endstone and purpur" style="max-width:100%; height:auto;" />
