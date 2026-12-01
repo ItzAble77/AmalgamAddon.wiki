@@ -15,4 +15,4 @@ Open the .mcaddon and .mcpack files to install them. Make sure to place the add-
 ## Bug Reports and Feature Requests
 Report bugs or request features in the official discord: [https://discord.gg/GqkK5bWMwD](https://discord.gg/GqkK5bWMwD)
 
-For more information about this project, see this YouTube channel: [https://youtube.com/@ItzAbil77](https://youtube.com/@ItzAbil77?sub_confirmation=1)
+For more information about this project, see this YouTube channel: [https://youtube.com/@amalgam-dev](https://youtube.com/@amalgam-dev?sub_confirmation=1)
